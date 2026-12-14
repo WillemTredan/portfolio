@@ -32,7 +32,7 @@
   /* Typo */
   --sans:"Geist",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --serif:"Instrument Serif",ui-serif,Georgia,serif;
-  --mono:"Geist Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --mono:"Instrument Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
 
   /* Rythme */
   --radius:18px;
@@ -579,3 +579,4 @@ p{text-wrap:pretty}
   97%,100%{left:55%;top:60%}}
 @keyframes gs-clk{0%,4.6%,5.4%,15.6%,16.4%,22.6%,23.4%,37.6%,38.4%,47.6%,48.4%,65.6%,66.4%,85.6%,86.4%,100%{transform:none}5%,16%,23%,38%,48%,66%,86%{transform:scale(.8)}}
 @media (max-width:720px){.case-visual:has(.v-simu):has(.nda){padding-bottom:64px}}
+.prow .n,.prow .y,.timeline .when,.metric b,.v-kpis{font-variant-numeric:tabular-nums}

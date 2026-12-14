@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cdiscount — Pricing Manager & Forge — Willem Tredan</title>
+<meta name="description" content="Étude de cas : refonte du Pricing Manager de Cdiscount et création de Forge, une skill IA qui génère des prototypes conformes au design system Altitude.">
+<meta name="theme-color" content="#0b0b0c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cdiscount — Pricing Manager & Forge — Willem Tredan">
+<meta property="og:description" content="Étude de cas : refonte du Pricing Manager de Cdiscount et création de Forge, une skill IA qui génère des prototypes conformes au design system Altitude.">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%239cc3b0'/%3E%3Cstop offset='.55' stop-color='%23e8693c'/%3E%3Cstop offset='1' stop-color='%235b4fd6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='41' font-family='monospace' font-size='24' font-weight='700' text-anchor='middle' fill='%230b0b0c'%3EWT%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css?v=1797248198">
+<script src="../assets/js/main.js?v=1797248198" defer></script>
+</head>
+<body style="--accent:#ff3b4e">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Willem Tredan, accueil">
+      <span class="brand-mark" aria-hidden="true">WT</span>
+      <span>Willem Tredan<small>Product Designer</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav"><span></span><span class="sr-only">Menu</span></button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="../projets.html" aria-current="page">Projets</a>
+      <a href="../index.html#expertises">Expertises</a>
+      <a href="../index.html#a-propos">À propos</a>
+      <a href="../assets/cv-willem-tredan.pdf" download>CV</a>
+      <a class="btn btn-primary" href="../index.html#contact">Me contacter</a>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+<section class="case-hero">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Fil d’Ariane"><a href="../projets.html">Projets</a><span aria-hidden="true">/</span><span aria-current="page">Cdiscount</span></nav>
+    <h1>Rendre le pricing de Cdiscount <span class="hl">pilotable en temps réel</span>.</h1>
+    <p class="lead">À la Design Factory de Cdiscount, j’ai entièrement refait l’outil des pricers, ceux qui fixent chaque jour le prix de milliers de produits. En parallèle, j’ai créé Forge, une skill IA qui produit des prototypes fidèles au design system.</p>
+    <dl class="facts"><div><dt>Client</dt><dd>Cdiscount · Design Factory</dd></div><div><dt>Rôle</dt><dd>Product Designer</dd></div><div><dt>Période</dt><dd>Oct. 2025 → aujourd’hui</dd></div><div><dt>Cible</dt><dd>Pricers (B2E) · B2C</dd></div><div><dt>Outils</dt><dd>Figma · Zeroheight · Claude Code</dd></div></dl>
+  </div>
+</section>
+<div class="wrap">
+  <figure class="case-visual reveal"><div class="visual" aria-hidden="true"><div class="v-window full shot "><div class="v-bar"><i></i><i></i><i></i><u></u></div><div class="shot-vp"><div class="shot-pic"><img src="../assets/img/cdiscount/pricing-dashboard.jpg" alt="" loading="lazy" decoding="async"><span class="blur" style="top:62%;left:14%;width:86%;height:38%"></span></div></div></div></div><span class="chip nda"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Données floutées · projet confidentiel</span><figcaption class="sr-only">Tableau de bord du Pricing Manager, données sensibles floutées.</figcaption></figure>
+  <div class="case-body">
+    <aside class="toc" aria-label="Sommaire"><span class="eyebrow" style="display:block;margin-bottom:14px">Sommaire</span><ol><li><a href="#contexte">Contexte</a></li><li><a href="#enjeux">Enjeux</a></li><li><a href="#solution">Solution</a></li><li><a href="#forge">Forge</a></li><li><a href="#resultats">Résultats</a></li></ol></aside>
+    <div>
+<section class="block reveal" id="contexte" aria-labelledby="h-contexte"><span class="eyebrow">01 · Contexte</span><h2 id="h-contexte">Un métier critique, un outil à bout de souffle</h2>
+<p>Les pricers de Cdiscount ajustent en continu les prix du catalogue : alignement sur la concurrence, respect des marges, gestion des exceptions. Leur outil devait les aider à décider vite, sans jamais perdre la maîtrise de la marge.</p>
+<p>J’ai rejoint la Design Factory, une organisation structurée dont les Ways of Working poussent chacun à se dépasser. Ma mission : repenser l’interface de bout en bout, dans le respect du design system <b>Altitude</b>.</p>
+<div class="quote">« Le bon prix, au bon moment, <span class="serif">sans sacrifier la marge</span>. » C’est la promesse que l’outil devait tenir pour les pricers.</div></section>
+<section class="block reveal" id="enjeux" aria-labelledby="h-enjeux"><span class="eyebrow">02 · Enjeux</span><h2 id="h-enjeux">Ce que l’outil devait permettre</h2>
+<div class="grid-3">
+<div class="card"><span class="num">A</span><h3>Voir l’essentiel en un coup d’œil</h3><p>Chiffre d’affaires, marge moyenne, SKU actifs, alertes en attente, taux de couverture : la santé du périmètre dès l’ouverture.</p></div>
+<div class="card"><span class="num">B</span><h3>Traiter les tâches du jour</h3><p>Une file de tâches priorisées, avec le prix actuel, le prix suggéré, la variation et la marge, et une validation en lot.</p></div>
+<div class="card"><span class="num">C</span><h3>Garder la main sur les règles</h3><p>Exclusions, seuils de validation, marges cibles par catégorie et décotes sur les offres groupées.</p></div>
+</div></section>
+<section class="block reveal" id="solution" aria-labelledby="h-solution"><span class="eyebrow">03 · Solution</span><h2 id="h-solution">Un cockpit pensé pour la décision</h2>
+<p>J’ai restructuré l’outil autour de sept espaces : Dashboard, Alertes, Produits, Exclusions, Alignements, Configurations et Pricing manuel. Trois parcours ont été conçus en détail, avec leurs cas nominaux et leurs déclinaisons.</p>
+<ol class="steps">
+<li><div><b>Dashboard</b>Indicateurs clés avec leur tendance, évolution de la marge sur 30 jours, répartition des SKU par gamme de prix, produits en alerte et tâches de pricing journalières.</div></li>
+<li><div><b>Exclusions &amp; seuil de validation</b>Exclure un produit ou un groupe du pricing automatique, puis définir le seuil au-delà duquel une variation de prix doit être validée.</div></li>
+<li><div><b>Configuration</b>Définir une marge cible par catégorie ou sous-catégorie, et le taux de décote des bundles produits.</div></li>
+</ol>
+<div class="inline-visual" aria-hidden="true"><div class="visual v-trio" aria-hidden="true"><div class="visual" aria-hidden="true"><div class="v-window full shot a"><div class="v-bar"><i></i><i></i><i></i><u></u></div><div class="shot-vp"><div class="shot-pic"><img src="../assets/img/cdiscount/pricing-dashboard.jpg" alt="" loading="lazy" decoding="async"><span class="blur" style="top:62%;left:14%;width:86%;height:38%"></span></div></div></div></div><div class="visual" aria-hidden="true"><div class="v-window full shot b"><div class="v-bar"><i></i><i></i><i></i><u></u></div><div class="shot-vp"><div class="shot-pic"><img src="../assets/img/cdiscount/pricing-exclusions.jpg" alt="" loading="lazy" decoding="async"><span class="blur" style="top:31%;left:15%;width:85%;height:69%"></span></div></div></div></div><div class="visual" aria-hidden="true"><div class="v-window full shot c"><div class="v-bar"><i></i><i></i><i></i><u></u></div><div class="shot-vp"><div class="shot-pic"><img src="../assets/img/cdiscount/pricing-config.jpg" alt="" loading="lazy" decoding="async"><span class="blur" style="top:30%;left:15%;width:85%;height:54%"></span></div></div></div></div></div></div>
+<div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>Projet confidentiel : les données sensibles des écrans (tâches de pricing, règles d’exclusion, frais de port) sont floutées.</span></div></section>
+<section class="block reveal" id="forge" aria-labelledby="h-forge"><span class="eyebrow">04 · En parallèle</span><h2 id="h-forge">Forge : l’IA au service de la Design Factory</h2>
+<p>J’ai créé <b>Forge</b>, une skill IA qui produit un prototype cliquable conforme au design system à partir d’une maquette Figma ou d’un simple brief. Elle applique automatiquement les guidelines et l’UX writing documentés dans Zeroheight.</p>
+<div class="inline-visual" aria-hidden="true"><div class="visual" aria-hidden="true"><div class="v-forge"><div class="v-prompt"><span class="p">/forge maquette → prototype</span><i style="width:80%"></i><i style="width:60%"></i><span>Lecture du design system…</span><span>Guidelines &amp; UX writing…</span><i style="width:70%"></i><span class="ok">✓ Prototype conforme · 4 thèmes</span></div><div class="v-comp"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div></div>
+<ul class="checklist">
+<li>Prototypes fidèles <b>au pixel près</b> au design system Altitude, sur <b>4 thèmes de marque</b></li>
+<li>Respect automatique des guidelines et de l’UX writing documentés dans Zeroheight</li>
+<li>Base de <b>47 fiches composants</b> vérifiées au pixel et mini-site de guidelines</li>
+<li>Kit d’onboarding et bibliothèque de prototypes partagés avec l’équipe</li>
+</ul></section>
+<section class="block reveal" id="resultats" aria-labelledby="h-resultats"><span class="eyebrow">05 · Résultats</span><h2 id="h-resultats">Ce qui a été livré</h2>
+<div class="metrics"><div class="metric fact"><span class="k">Livrable</span><div class="v">7</div><p class="l">espaces métier repensés dans le Pricing Manager</p></div><div class="metric fact"><span class="k">Livrable</span><div class="v">47</div><p class="l">fiches composants vérifiées au pixel</p></div><div class="metric fact"><span class="k">Livrable</span><div class="v">4</div><p class="l">thèmes de marque couverts par Forge</p></div></div>
+<ul class="checklist">
+<li>Forge mis à disposition de toute la Design Factory : un prototype cliquable conforme au DS, à partir d’une maquette ou d’un brief</li>
+<li>Des usages de l’IA industrialisés au service de l’équipe design</li>
+</ul></section>
+
+    </div>
+  </div>
+  <nav class="next" aria-label="Autres projets">
+    <a class="prev" href="hyperplanning.html" style="--accent:#f5a524"><span class="mono">← Projet précédent</span><b>HyperPlanning</b><span class="d">Intranet · Éducation</span></a>
+    <a class="nxt" href="beezup.html" style="--accent:#6d5dfc"><span class="mono">Projet suivant →</span><b>Octopia · BeezUP</b><span class="d">Marketplace · Refonte · DA</span></a>
+  </nav>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">WT</span><span>Willem Tredan<small>Product Designer · UX Republic</small></span></a>
+      <p style="margin-top:16px;color:var(--muted);max-width:36ch;font-size:15px">Product Designer depuis 7 ans. E-commerce, design system, IA et fintech.</p>
+    </div>
+    <div>
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="../projets.html">Projets</a></li>
+        <li><a href="../index.html#a-propos">À propos</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Ailleurs</h4>
+      <ul>
+        <li><a href="../assets/cv-willem-tredan.pdf" download>CV (PDF)</a></li>
+        <li><a data-link="linkedin" href="#">LinkedIn</a></li>
+        <li><a data-link="behance" href="#">Behance</a></li>
+        <li><a data-link="email" href="#">E-mail</a></li>
+      </ul>
+    </div>
+    <div class="legal"><span>© <span data-year>2026</span> Willem Tredan</span><span>Conçu et codé à Bordeaux</span></div>
+  </div>
+</footer>
+</body>
+</html>

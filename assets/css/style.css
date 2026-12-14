@@ -655,3 +655,6 @@ p{text-wrap:pretty}
 @keyframes sm-clk{0%,4.4%,5.2%,19.8%,20.6%,45.8%,46.6%,70.8%,71.6%,88.8%,89.6%,100%{transform:none}4.8%,20.2%,46.2%,71.2%,89.2%{transform:scale(.82)}}
 .checklist+p{margin-top:20px}
 @media (max-width:720px){.inline-visual:has(.v-simu){padding:4%}}
+.case-visual:has(.v-simu){aspect-ratio:auto;padding:4.5% 9% 5%}
+.case-visual>.visual.v-simu{position:relative;inset:auto}
+@media (max-width:720px){.case-visual:has(.v-simu){padding:5% 4%}}
